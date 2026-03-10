@@ -1,0 +1,21 @@
+body{
+	font-family: 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	background: #4a5759;
+}
+#container{
+	margin: 40px;
+	background: #d8e2dc;
+	border-radius: 12px;
+	padding: 10px 30px;
+}
+#price-section{
+	display: flex;
+	align-items: center;
+	gap: 8px;           /* Adds a specific gap between "Price:" and the icon */
+}
+#price{
+	margin: 0;
+}
+img{
+	width: 22px;
+}
